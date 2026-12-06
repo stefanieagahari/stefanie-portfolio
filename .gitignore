@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local skill pack (not part of the site)
+/ui-ux-pro-max-skill-main/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

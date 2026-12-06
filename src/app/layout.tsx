@@ -4,7 +4,6 @@ import localFont from "next/font/local";
 
 import { AppMotionProviders } from "@/components/AppMotionProviders";
 import { AtmosphericBackground } from "@/components/AtmosphericBackground";
-import { ThemeProvider } from "@/components/theme-provider";
 import { profile } from "@/data/portfolio";
 
 import "./globals.css";
@@ -69,14 +68,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      suppressHydrationWarning
       className={`${anton.variable} ${leagueSpartan.variable} ${caveat.variable} ${jetbrainsMono.variable} ${glacialIndifference.variable} h-full antialiased`}
     >
       <body className="relative min-h-full">
-        <ThemeProvider>
-          <AtmosphericBackground />
-          <AppMotionProviders>{children}</AppMotionProviders>
-        </ThemeProvider>
+        <AtmosphericBackground />
+        <AppMotionProviders>{children}</AppMotionProviders>
       </body>
     </html>
   );

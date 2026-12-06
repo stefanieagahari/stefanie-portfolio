@@ -35,7 +35,6 @@ export function MaskingTape({
       className={cn(
         "pointer-events-none absolute z-20 h-5 w-16 motion-safe-rotate sm:h-6 sm:w-20",
         "border-x border-white/20 bg-amber-100/75 shadow-xs backdrop-blur-[2px]",
-        "dark:bg-sky-100/25",
         tapePlacementClass[placement],
         className,
       )}
@@ -113,7 +112,7 @@ function HandArrow({
     <svg
       aria-hidden="true"
       viewBox="0 0 60 56"
-      className={cn("h-8 w-10 text-sky-300 dark:text-sky-300", className)}
+      className={cn("h-8 w-10 text-sky-300", className)}
       fill="none"
       stroke="currentColor"
       strokeWidth="1.75"
@@ -139,7 +138,7 @@ export function HandwrittenNote({
   return (
     <div
       className={cn(
-        "font-script inline-flex items-center gap-2 text-lg text-blue-700 sm:text-xl dark:text-sky-300",
+        "font-script inline-flex items-center gap-2 text-lg text-blue-700 sm:text-xl",
         className,
       )}
     >

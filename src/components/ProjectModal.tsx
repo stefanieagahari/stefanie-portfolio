@@ -61,7 +61,7 @@ export function ProjectModal({
 
   return (
     <Dialog open={project !== null} onOpenChange={onOpenChange}>
-      <DialogContent className="max-h-[min(85vh,42rem)] overflow-y-auto border-blue-400/25 sm:max-w-2xl dark:bg-[#09132B]">
+      <DialogContent className="max-h-[min(85vh,42rem)] overflow-y-auto border-blue-400/25 bg-[#F8FAFC] sm:max-w-2xl">
         {project ? (
           <motion.div
             initial={{ opacity: 0, scale: 0.95, y: 14 }}
@@ -69,7 +69,26 @@ export function ProjectModal({
             transition={SPRING_TACTILE}
             className="space-y-6"
           >
-            <DialogHeader className="pr-10">
+            {project.links?.filter(isAppStoreLink).map((link) => (
+              <motion.div
+                key={link.href}
+                className="absolute top-2.5 right-14 z-10"
+                whileHover={{ y: -1 }}
+                whileTap={{ scale: 0.96 }}
+                transition={SPRING_TACTILE}
+              >
+                <AppStoreBadge
+                  href={link.href}
+                  className="[&_img]:h-8 [&_img]:sm:h-9"
+                />
+              </motion.div>
+            ))}
+
+            <DialogHeader
+              className={
+                project.links?.some(isAppStoreLink) ? "pr-40 sm:pr-44" : "pr-10"
+              }
+            >
               <DialogTitle className="font-display text-3xl uppercase">
                 {project.title}
               </DialogTitle>
@@ -141,19 +160,11 @@ export function ProjectModal({
                   ))}
                 </div>
               </div>
-              {project.links && project.links.length > 0 ? (
+              {project.links?.filter((link) => !isAppStoreLink(link)).length ? (
                 <div className="flex flex-wrap items-center gap-3">
-                  {project.links.map((link) =>
-                    isAppStoreLink(link) ? (
-                      <motion.div
-                        key={link.href}
-                        whileHover={{ y: -2 }}
-                        whileTap={{ scale: 0.96 }}
-                        transition={SPRING_TACTILE}
-                      >
-                        <AppStoreBadge href={link.href} />
-                      </motion.div>
-                    ) : (
+                  {project.links
+                    .filter((link) => !isAppStoreLink(link))
+                    .map((link) => (
                       <motion.div
                         key={link.href}
                         whileHover={{ y: -2 }}
@@ -171,8 +182,7 @@ export function ProjectModal({
                           </a>
                         </Button>
                       </motion.div>
-                    ),
-                  )}
+                    ))}
                 </div>
               ) : null}
             </div>

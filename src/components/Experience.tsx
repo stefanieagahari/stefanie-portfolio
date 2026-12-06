@@ -47,7 +47,7 @@ export function Experience() {
               >
                 <motion.span
                   aria-hidden="true"
-                  className="absolute top-6 -left-[2.15rem] size-3 rotate-45 bg-blue-500 ring-4 ring-[#F7F6F2] dark:ring-[#02040A]"
+                  className="absolute top-6 -left-[2.15rem] size-3 rotate-45 bg-blue-500 ring-4 ring-[#F7F6F2]"
                   initial={{ scale: 0 }}
                   whileInView={{ scale: 1 }}
                   viewport={{ once: true, amount: 0.6 }}

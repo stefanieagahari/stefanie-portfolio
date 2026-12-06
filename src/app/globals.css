@@ -3,8 +3,6 @@
 @import "shadcn/tailwind.css";
 @import "../../assets/design-tokens.css";
 
-@custom-variant dark (&:is(.dark *));
-
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -131,32 +129,7 @@
     background-size: 100% 32px;
   }
 
-  .bg-ruled-dark {
-    background-image: linear-gradient(
-      to bottom,
-      rgba(148, 197, 255, 0.055) 1px,
-      transparent 1px
-    );
-    background-size: 100% 32px;
-  }
-
-  .bg-noise {
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
-    background-size: 180px 180px;
-  }
-
   .surface-glass {
-    background: rgba(8, 16, 36, 0.8);
-    border: 1px solid rgba(96, 165, 250, 0.22);
-    backdrop-filter: blur(12px);
-  }
-
-  .dark .surface-glass {
-    background: rgba(8, 16, 36, 0.8);
-  }
-
-  :root:not(.dark) .surface-glass,
-  html:not(.dark) .surface-glass {
     background: rgba(248, 250, 252, 0.92);
     border: 1px solid rgba(15, 23, 42, 0.12);
     backdrop-filter: blur(8px);
@@ -164,10 +137,6 @@
 
   .shadow-tactile {
     box-shadow: 6px 6px 0px rgba(37, 99, 235, 0.55);
-  }
-
-  .shadow-tactile-light {
-    box-shadow: 4px 4px 0px rgba(255, 255, 255, 0.18);
   }
 }
 

@@ -9,7 +9,6 @@ import {
   StaggerContainer,
   StaggerItem,
 } from "@/components/motion-primitives";
-import { ThemeToggle } from "@/components/theme-toggle";
 import { Button } from "@/components/ui/button";
 import {
   Sheet,
@@ -53,7 +52,7 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-blue-400/20 bg-[#F7F6F2]/85 backdrop-blur-md dark:bg-[#030714]/80">
+    <header className="sticky top-0 z-50 border-b border-blue-400/20 bg-[#F7F6F2]/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <div className="flex min-w-0 items-center gap-3">
           <div
@@ -119,7 +118,6 @@ export function Navbar() {
         </div>
 
         <div className="flex items-center gap-2">
-          <ThemeToggle />
           <motion.div
             whileHover={{ y: -1.5 }}
             whileTap={{ scale: 0.96 }}
@@ -150,7 +148,7 @@ export function Navbar() {
             </SheetTrigger>
             <SheetContent
               side="right"
-              className="w-full border-blue-400/20 sm:max-w-sm dark:bg-[#09132B]"
+              className="w-full border-blue-400/20 bg-[#F8FAFC] sm:max-w-sm"
             >
               <SheetHeader>
                 <SheetTitle className="font-display text-2xl uppercase">

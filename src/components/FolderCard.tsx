@@ -8,7 +8,6 @@ import {
 } from "motion/react";
 import { useRef, type KeyboardEvent } from "react";
 
-import { AppStoreBadge, isAppStoreLink } from "@/components/AppStoreBadge";
 import { EASE_EDITORIAL, SPRING_TACTILE } from "@/components/motion-primitives";
 import { DevicePreview } from "@/components/scrapbook-ui";
 import { cn } from "@/lib/utils";
@@ -205,7 +204,7 @@ export function FolderCard({
                 ))}
               </div>
 
-              <div className="mt-7 flex flex-wrap items-center gap-4">
+              <div className="mt-7">
                 <span
                   className={cn(
                     "inline-flex w-max items-center gap-1.5 whitespace-nowrap border-b-2 pb-1 font-mono text-xs font-bold tracking-[0.14em] uppercase transition-transform duration-200 group-hover:translate-x-0.5",
@@ -217,15 +216,6 @@ export function FolderCard({
                     ↗
                   </span>
                 </span>
-                {project.links
-                  ?.filter(isAppStoreLink)
-                  .map((link) => (
-                    <AppStoreBadge
-                      key={link.href}
-                      href={link.href}
-                      onClick={(event) => event.stopPropagation()}
-                    />
-                  ))}
               </div>
             </div>
 
@@ -238,7 +228,7 @@ export function FolderCard({
                 <div className="pointer-events-none absolute top-3 left-2 z-20 h-6 w-20 -rotate-[28deg] transition-transform duration-200 group-hover:-rotate-[29.5deg]">
                   <span
                     aria-hidden="true"
-                    className="block h-full w-full border-x border-white/20 bg-amber-100/80 shadow-xs backdrop-blur-[2px] dark:bg-sky-100/30"
+                    className="block h-full w-full border-x border-white/20 bg-amber-100/80 shadow-xs backdrop-blur-[2px]"
                     style={{
                       clipPath:
                         "polygon(2% 0%, 98% 0%, 100% 18%, 97% 35%, 100% 52%, 98% 70%, 100% 88%, 98% 100%, 2% 100%, 0% 85%, 3% 68%, 0% 50%, 2% 32%, 0% 15%)",
@@ -248,7 +238,7 @@ export function FolderCard({
                 <div className="pointer-events-none absolute top-3 right-2 z-20 h-6 w-20 rotate-[28deg] transition-transform duration-200 group-hover:rotate-[29.5deg]">
                   <span
                     aria-hidden="true"
-                    className="block h-full w-full border-x border-white/20 bg-amber-100/80 shadow-xs backdrop-blur-[2px] dark:bg-sky-100/30"
+                    className="block h-full w-full border-x border-white/20 bg-amber-100/80 shadow-xs backdrop-blur-[2px]"
                     style={{
                       clipPath:
                         "polygon(2% 0%, 98% 0%, 100% 18%, 97% 35%, 100% 52%, 98% 70%, 100% 88%, 98% 100%, 2% 100%, 0% 85%, 3% 68%, 0% 50%, 2% 32%, 0% 15%)",

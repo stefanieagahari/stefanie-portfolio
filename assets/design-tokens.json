@@ -142,22 +142,5 @@
       "offset": { "$value": "2px", "$type": "dimension" },
       "color": { "$value": "{semantic.color.ring}", "$type": "color" }
     }
-  },
-  "dark": {
-    "semantic": {
-      "color": {
-        "background": { "$value": "{primitive.color.obsidian.950}", "$type": "color" },
-        "foreground": { "$value": "{primitive.color.slate.50}", "$type": "color" },
-        "card": { "$value": "{primitive.color.obsidian.800}", "$type": "color" },
-        "card-foreground": { "$value": "{primitive.color.slate.50}", "$type": "color" },
-        "ink": { "$value": "{primitive.color.slate.50}", "$type": "color" },
-        "secondary": { "$value": "{primitive.color.obsidian.700}", "$type": "color" },
-        "secondary-foreground": { "$value": "{primitive.color.slate.50}", "$type": "color" },
-        "muted": { "$value": "{primitive.color.obsidian.700}", "$type": "color" },
-        "muted-foreground": { "$value": "{primitive.color.slate.400}", "$type": "color" },
-        "border": { "$value": "rgba(96, 165, 250, 0.22)", "$type": "color" },
-        "primary-hover": { "$value": "{primitive.color.blue.500}", "$type": "color" }
-      }
-    }
   }
 }

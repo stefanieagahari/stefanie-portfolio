@@ -112,29 +112,3 @@
   --ring-color: #2563EB;
 }
 
-/* === DARK MODE (obsidian mesh surfaces) === */
-.dark {
-  --ds-background: #02040A;
-  --ds-foreground: #F8FAFC;
-  --ds-card: #09132B;
-  --ds-card-foreground: #F8FAFC;
-  --ds-ink: #F8FAFC;
-  --ds-primary: #2563EB;
-  --ds-primary-hover: #3B82F6;
-  --ds-primary-foreground: #FFFFFF;
-  --ds-secondary: #081229;
-  --ds-secondary-foreground: #F8FAFC;
-  --ds-muted: #081229;
-  --ds-muted-foreground: #94A3B8;
-  --ds-accent: #2563EB;
-  --ds-accent-foreground: #FFFFFF;
-  --ds-border: rgba(96, 165, 250, 0.22);
-  --ds-ring: #3B82F6;
-  --ds-surface-paper: #F8FAFC;
-  --ds-surface-card: rgba(8, 16, 36, 0.8);
-  --ds-border-subtle: rgba(96, 165, 250, 0.22);
-  --ds-border-strong: rgba(147, 197, 253, 0.42);
-  --card-bg: rgba(8, 16, 36, 0.8);
-  --card-border: rgba(96, 165, 250, 0.22);
-  --dialog-bg: #09132B;
-}

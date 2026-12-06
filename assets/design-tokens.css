@@ -1,0 +1,140 @@
+/* Design Tokens - synced with design-tokens.json */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-obsidian-950: #02040A;
+  --primitive-color-obsidian-900: #040711;
+  --primitive-color-obsidian-850: #050B1A;
+  --primitive-color-obsidian-800: #09132B;
+  --primitive-color-obsidian-700: #081229;
+  --primitive-color-glow-royal: #0038FF;
+  --primitive-color-glow-cobalt: #001F8E;
+  --primitive-color-glow-electric: #1D4ED8;
+  --primitive-color-glow-deep: #001B6B;
+  --primitive-color-paper-ivory: #F7F6F2;
+  --primitive-color-paper-rule: #E4E2DA;
+  --primitive-color-paper-white: #F8FAFC;
+  --primitive-color-sticky-yellow: #FDE047;
+  --primitive-color-sticky-amber: #F5C430;
+  --primitive-color-sticky-sky: #BAE6FD;
+  --primitive-color-sticky-mint: #A7F3D0;
+  --primitive-color-sticky-coral: #FECDD3;
+  --primitive-color-sticky-ice: #D8ECFF;
+  --primitive-color-slate-50: #F8FAFC;
+  --primitive-color-slate-300: #CBD5E1;
+  --primitive-color-slate-400: #94A3B8;
+  --primitive-color-slate-600: #475569;
+  --primitive-color-slate-900: #0F172A;
+  --primitive-color-slate-950: #020617;
+  --primitive-color-blue-400: #60A5FA;
+  --primitive-color-blue-500: #3B82F6;
+  --primitive-color-blue-600: #2563EB;
+  --primitive-color-blue-700: #1D4ED8;
+  --primitive-color-red-600: #DC2626;
+  --primitive-color-white: #FFFFFF;
+  --primitive-spacing-1: 0.25rem;
+  --primitive-spacing-2: 0.5rem;
+  --primitive-spacing-3: 0.75rem;
+  --primitive-spacing-4: 1rem;
+  --primitive-spacing-6: 1.5rem;
+  --primitive-spacing-8: 2rem;
+  --primitive-spacing-20: 5rem;
+  --primitive-spacing-24: 6rem;
+  --primitive-fontSize-sm: 0.875rem;
+  --primitive-fontSize-base: 1rem;
+  --primitive-fontSize-lg: 1.125rem;
+  --primitive-fontSize-2xl: 1.75rem;
+  --primitive-fontSize-3xl: 2rem;
+  --primitive-fontSize-hero: 3rem;
+  --primitive-radius-sm: 2px;
+  --primitive-radius-md: 6px;
+  --primitive-radius-lg: 8px;
+  --primitive-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --primitive-shadow-tactile: 6px 6px 0px rgba(37, 99, 235, 0.55);
+  --primitive-duration-fast: 150ms;
+  --primitive-duration-normal: 200ms;
+}
+
+/* === SEMANTIC (light = paper) === */
+:root {
+  --ds-background: #F7F6F2;
+  --ds-foreground: #0F172A;
+  --ds-card: #F8FAFC;
+  --ds-card-foreground: #020617;
+  --ds-ink: #020617;
+  --ds-primary: #2563EB;
+  --ds-primary-hover: #3B82F6;
+  --ds-primary-foreground: #FFFFFF;
+  --ds-secondary: #BAE6FD;
+  --ds-secondary-foreground: #020617;
+  --ds-muted: #EDEBE4;
+  --ds-muted-foreground: #475569;
+  --ds-accent: #2563EB;
+  --ds-accent-foreground: #FFFFFF;
+  --ds-border: #E4E2DA;
+  --ds-ring: #2563EB;
+  --ds-destructive: #DC2626;
+  --ds-destructive-foreground: #FFFFFF;
+  --ds-surface-paper: #F8FAFC;
+  --ds-surface-card: #F8FAFC;
+  --ds-sticky-yellow: #FDE047;
+  --ds-sticky-amber: #F5C430;
+  --ds-sticky-sky: #BAE6FD;
+  --ds-sticky-mint: #A7F3D0;
+  --ds-sticky-coral: #FECDD3;
+  --ds-border-subtle: rgba(15, 23, 42, 0.12);
+  --ds-border-strong: rgba(15, 23, 42, 0.28);
+  --spacing-section: 5rem;
+  --spacing-section-lg: 6rem;
+}
+
+/* === COMPONENTS === */
+:root {
+  --button-bg: #2563EB;
+  --button-fg: #FFFFFF;
+  --button-hover-bg: #3B82F6;
+  --button-padding-x: 1rem;
+  --button-padding-y: 0.5rem;
+  --button-radius: 6px;
+  --button-min-height: 44px;
+  --badge-radius: 2px;
+  --badge-font-size: 0.875rem;
+  --card-bg: #F8FAFC;
+  --card-border: #E4E2DA;
+  --card-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --card-padding: 1.5rem;
+  --card-radius: 8px;
+  --dialog-bg: #F8FAFC;
+  --dialog-radius: 8px;
+  --dialog-padding: 1.5rem;
+  --ring-width: 2px;
+  --ring-offset: 2px;
+  --ring-color: #2563EB;
+}
+
+/* === DARK MODE (obsidian mesh surfaces) === */
+.dark {
+  --ds-background: #02040A;
+  --ds-foreground: #F8FAFC;
+  --ds-card: #09132B;
+  --ds-card-foreground: #F8FAFC;
+  --ds-ink: #F8FAFC;
+  --ds-primary: #2563EB;
+  --ds-primary-hover: #3B82F6;
+  --ds-primary-foreground: #FFFFFF;
+  --ds-secondary: #081229;
+  --ds-secondary-foreground: #F8FAFC;
+  --ds-muted: #081229;
+  --ds-muted-foreground: #94A3B8;
+  --ds-accent: #2563EB;
+  --ds-accent-foreground: #FFFFFF;
+  --ds-border: rgba(96, 165, 250, 0.22);
+  --ds-ring: #3B82F6;
+  --ds-surface-paper: #F8FAFC;
+  --ds-surface-card: rgba(8, 16, 36, 0.8);
+  --ds-border-subtle: rgba(96, 165, 250, 0.22);
+  --ds-border-strong: rgba(147, 197, 253, 0.42);
+  --card-bg: rgba(8, 16, 36, 0.8);
+  --card-border: rgba(96, 165, 250, 0.22);
+  --dialog-bg: #09132B;
+}

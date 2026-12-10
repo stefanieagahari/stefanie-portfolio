@@ -22,13 +22,12 @@ export function Projects() {
   const [filter, setFilter] = useState<ProjectFilter>("All");
   const [selected, setSelected] = useState<Project | null>(null);
 
-  const visible = useMemo(
-    () =>
-      filter === "All"
-        ? projects
-        : projects.filter((project) => project.categories.includes(filter)),
-    [filter],
-  );
+  const visible = useMemo(() => {
+    const listed = projects.filter((project) => project.listed !== false);
+    return filter === "All"
+      ? listed
+      : listed.filter((project) => project.categories.includes(filter));
+  }, [filter]);
 
   return (
     <section id="projects" className="scroll-mt-24 py-20 md:py-24">

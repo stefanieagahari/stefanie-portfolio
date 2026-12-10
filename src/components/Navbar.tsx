@@ -128,7 +128,12 @@ export function Navbar() {
               asChild
               className="min-h-11 rounded-[6px] font-mono text-xs tracking-wider uppercase"
             >
-              <a href={profile.resume} target="_blank" rel="noreferrer" download>
+              <a
+                href={profile.resume}
+                target="_blank"
+                rel="noreferrer"
+                download={profile.resumeFileName}
+              >
                 <Download className="size-3.5" strokeWidth={1.5} aria-hidden />
                 Resume
               </a>
@@ -176,7 +181,12 @@ export function Navbar() {
                   asChild
                   className="min-h-11 w-full font-mono tracking-wider uppercase"
                 >
-                  <a href={profile.resume} target="_blank" rel="noreferrer" download>
+                  <a
+                    href={profile.resume}
+                    target="_blank"
+                    rel="noreferrer"
+                    download={profile.resumeFileName}
+                  >
                     <Download className="size-3.5" strokeWidth={1.5} aria-hidden />
                     Resume / CV
                   </a>

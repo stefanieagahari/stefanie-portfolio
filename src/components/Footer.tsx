@@ -108,7 +108,12 @@ export function Footer() {
                     variant="outline"
                     className="min-h-11 rounded-[6px] border-slate-950/30 bg-white/50 font-mono text-xs tracking-wider text-slate-950 uppercase hover:bg-white"
                   >
-                    <a href={profile.resume} target="_blank" rel="noreferrer">
+                    <a
+                      href={profile.resume}
+                      target="_blank"
+                      rel="noreferrer"
+                      download={profile.resumeFileName}
+                    >
                       Download CV
                     </a>
                   </Button>

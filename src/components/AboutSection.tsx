@@ -46,8 +46,7 @@ export function AboutSection() {
             <p>
               Currently studying {education.degree} at {education.institution}{" "}
               in {education.location}, with hands-on iOS product work through
-              Apple Developer Academy @ UC and operational IT experience as an
-              intern at JW Marriott Hotel Surabaya.
+              Apple Developer Academy @ UC.
             </p>
           </RevealOnScroll>
 

@@ -9,9 +9,8 @@ import {
 import { useRef, type KeyboardEvent } from "react";
 
 import { EASE_EDITORIAL, SPRING_TACTILE } from "@/components/motion-primitives";
-import { DevicePreview } from "@/components/scrapbook-ui";
 import { cn } from "@/lib/utils";
-import { projectMonogram, type Project } from "@/data/portfolio";
+import type { Project } from "@/data/portfolio";
 
 const colorways = [
   {
@@ -156,112 +155,65 @@ export function FolderCard({
             )}
           />
 
-          <div className="relative grid grid-cols-1 items-center gap-8 p-6 sm:p-10 md:p-12 lg:grid-cols-12 lg:gap-10">
-            <div className="lg:col-span-5">
-              <p
-                className={cn(
-                  "font-mono text-[11px] tracking-[0.14em] uppercase",
-                  colorway.accent,
-                )}
-              >
-                • {project.categories[0].toUpperCase()}
-                {project.featured ? (
-                  <span className={cn("ml-2", colorway.muted)}>
-                    • Shipped on App Store
-                  </span>
-                ) : null}
-              </p>
+          <div className="relative p-6 sm:p-10 md:p-12">
+            <p
+              className={cn(
+                "font-mono text-[11px] tracking-[0.14em] uppercase",
+                colorway.accent,
+              )}
+            >
+              • {project.categories[0].toUpperCase()}
+              {project.featured ? (
+                <span className={cn("ml-2", colorway.muted)}>
+                  • Shipped on App Store
+                </span>
+              ) : null}
+            </p>
 
-              <h3
-                className={cn(
-                  "font-heading mt-3 text-3xl leading-[1.08] font-bold tracking-tight sm:text-4xl md:text-[42px]",
-                  colorway.title,
-                )}
-              >
-                {project.title}
-              </h3>
+            <h3
+              className={cn(
+                "font-heading mt-3 max-w-3xl text-3xl leading-[1.08] font-bold tracking-tight sm:text-4xl md:text-[42px]",
+                colorway.title,
+              )}
+            >
+              {project.title}
+            </h3>
 
-              <p
-                className={cn(
-                  "mt-4 line-clamp-3 text-sm leading-relaxed opacity-85 sm:text-base",
-                  colorway.muted,
-                )}
-              >
-                {project.tagline}
-              </p>
+            <p
+              className={cn(
+                "mt-4 max-w-3xl text-sm leading-relaxed opacity-85 sm:text-base",
+                colorway.muted,
+              )}
+            >
+              {project.tagline}
+            </p>
 
-              <div className="mt-5 flex flex-wrap gap-2">
-                {project.stack.slice(0, 4).map((item) => (
-                  <span
-                    key={item}
-                    className={cn(
-                      "rounded-[4px] border px-2 py-1 font-mono text-[10px] tracking-wider uppercase",
-                      colorway.tag,
-                    )}
-                  >
-                    {item}
-                  </span>
-                ))}
-              </div>
-
-              <div className="mt-7">
+            <div className="mt-5 flex flex-wrap gap-2">
+              {project.stack.slice(0, 4).map((item) => (
                 <span
+                  key={item}
                   className={cn(
-                    "inline-flex w-max items-center gap-1.5 whitespace-nowrap border-b-2 pb-1 font-mono text-xs font-bold tracking-[0.14em] uppercase transition-transform duration-200 group-hover:translate-x-0.5",
-                    colorway.link,
+                    "rounded-[4px] border px-2 py-1 font-mono text-[10px] tracking-wider uppercase",
+                    colorway.tag,
                   )}
                 >
-                  View project
-                  <span className="inline-block shrink-0 transition-transform duration-200 group-hover:translate-x-[3px] group-hover:-translate-y-[3px]">
-                    ↗
-                  </span>
+                  {item}
                 </span>
-              </div>
+              ))}
             </div>
 
-            <div className="lg:col-span-7">
-              <motion.div
-                className="relative aspect-[16/10] overflow-hidden rounded-[2px] border-2 border-white/95 bg-[#050A18] shadow-2xl"
-                whileHover={reduceMotion ? undefined : { scale: 1.025 }}
-                transition={{ duration: 0.35, ease: EASE_EDITORIAL }}
+            <div className="mt-7">
+              <span
+                className={cn(
+                  "inline-flex w-max items-center gap-1.5 whitespace-nowrap border-b-2 pb-1 font-mono text-xs font-bold tracking-[0.14em] uppercase transition-transform duration-200 group-hover:translate-x-0.5",
+                  colorway.link,
+                )}
               >
-                <div className="pointer-events-none absolute top-3 left-2 z-20 h-6 w-20 -rotate-[28deg] transition-transform duration-200 group-hover:-rotate-[29.5deg]">
-                  <span
-                    aria-hidden="true"
-                    className="block h-full w-full border-x border-white/20 bg-amber-100/80 shadow-xs backdrop-blur-[2px]"
-                    style={{
-                      clipPath:
-                        "polygon(2% 0%, 98% 0%, 100% 18%, 97% 35%, 100% 52%, 98% 70%, 100% 88%, 98% 100%, 2% 100%, 0% 85%, 3% 68%, 0% 50%, 2% 32%, 0% 15%)",
-                    }}
-                  />
-                </div>
-                <div className="pointer-events-none absolute top-3 right-2 z-20 h-6 w-20 rotate-[28deg] transition-transform duration-200 group-hover:rotate-[29.5deg]">
-                  <span
-                    aria-hidden="true"
-                    className="block h-full w-full border-x border-white/20 bg-amber-100/80 shadow-xs backdrop-blur-[2px]"
-                    style={{
-                      clipPath:
-                        "polygon(2% 0%, 98% 0%, 100% 18%, 97% 35%, 100% 52%, 98% 70%, 100% 88%, 98% 100%, 2% 100%, 0% 85%, 3% 68%, 0% 50%, 2% 32%, 0% 15%)",
-                    }}
-                  />
-                </div>
-
-                <div className="flex h-full w-full items-center justify-center p-3 sm:p-4">
-                  <DevicePreview
-                    title={project.title}
-                    monogram={projectMonogram(project.title)}
-                    category={project.categories.join(" · ")}
-                    highlights={project.stack}
-                    image={project.image}
-                    variant={
-                      project.categories.includes("Full-Stack & IoT")
-                        ? "browser"
-                        : "ipad"
-                    }
-                    className="h-full !max-h-none !w-full !max-w-none !aspect-auto border-0 bg-transparent p-0 shadow-none"
-                  />
-                </div>
-              </motion.div>
+                View project
+                <span className="inline-block shrink-0 transition-transform duration-200 group-hover:translate-x-[3px] group-hover:-translate-y-[3px]">
+                  ↗
+                </span>
+              </span>
             </div>
           </div>
         </div>
